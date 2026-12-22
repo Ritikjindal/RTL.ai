@@ -1,7 +1,7 @@
 # RTL.ai — Constraint Optimization through RTL Enhancement Using Generative AI
 
-Nebula Hackathon 2026 (Digital track) · Team **RTL.ai** · BITS Pilani, Pilani Campus
-Ritik Jindal · Tushar Bansal · Brind Akabari
+Team **RTL.ai** · BITS Pilani, Pilani Campus
+Ritik Jindal · Tushar Bansal· Brind Akabari
 
 An automated timing-closure loop: it synthesizes an RTL design, times it, works out
 which module owns the critical path, asks a generative model to rewrite that module,
